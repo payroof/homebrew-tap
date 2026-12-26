@@ -1,6 +1,6 @@
 cask "wallet" do
-  version "0.4.1"
-  sha256 "b117a6a6c3bf7964137169d6776f2cecc99673938d455b6e796b8c36d238f3d6"
+  version "0.5.0"
+  sha256 "3f0b102d0117a0cd2fcac0f53cffc3f4a785386035226ff0b239ba1b5ef6ede1"
 
   url "https://github.com/payroof/wallet/releases/download/v#{version}/Payroof.dmg"
   name "Payroof Wallet"
